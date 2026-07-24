@@ -6,13 +6,13 @@ const path = require('path');
 const { spawnSync } = require('child_process');
 
 const root = path.resolve(__dirname, '..');
-const home = fs.mkdtempSync(path.join(os.tmpdir(), 'bossmate-test-'));
+const home = fs.mkdtempSync(path.join(os.tmpdir(), 'job-search-ai-test-'));
 
 function run(script, args = [], extraEnv = {}) {
   return spawnSync(process.execPath, [path.join(__dirname, script), ...args], {
     cwd: root,
     encoding: 'utf8',
-    env: { ...process.env, BOSSMATE_HOME: home, ...extraEnv },
+    env: { ...process.env, JOB_SEARCH_AI_HOME: home, ...extraEnv },
   });
 }
 

@@ -14,7 +14,7 @@ function value(name) {
 }
 
 function help() {
-  console.log(`BossMate dedicated browser launcher
+  console.log(`Job Search AI dedicated browser launcher
 
 Usage:
   node scripts/setup-browser.js [options]
@@ -22,7 +22,7 @@ Usage:
 Options:
   --browser=<edge|chrome>  Browser to launch; default: edge
   --port=<number>          CDP port; default: 9222
-  --home=<path>            Private workspace; default: ~/.bossmate
+  --home=<path>            Private workspace; default: ~/.job-search-ai
   --executable=<path>      Use a specific Edge/Chrome executable
   --dry-run                Validate and print the launch plan without starting
   --help                   Show this help`);
@@ -52,8 +52,8 @@ function options() {
   if (!Number.isInteger(port) || port < 1024 || port > 65535) {
     throw new Error('--port must be an integer from 1024 to 65535');
   }
-  const home = path.resolve(value('home') || process.env.BOSSMATE_HOME || process.env.BOSS_JOB_HOME ||
-    path.join(os.homedir(), '.bossmate'));
+  const home = path.resolve(value('home') || process.env.JOB_SEARCH_AI_HOME || process.env.BOSS_JOB_HOME ||
+    path.join(os.homedir(), '.job-search-ai'));
   const requested = value('executable');
   const executable = requested
     ? path.resolve(requested)
@@ -114,6 +114,6 @@ async function main() {
 }
 
 main().catch(error => {
-  console.error(`BossMate browser setup failed: ${error.message}`);
+  console.error(`Job Search AI browser setup failed: ${error.message}`);
   process.exit(1);
 });

@@ -1,15 +1,15 @@
 <div align="center">
 
-# BossMate
+# Job Search AI
 
 ### 让 AI 认真读完每个 JD，再决定要不要开口。
 
 一个安装到 **Codex、Claude Code、OpenCode、Hermes 或 WorkBuddy** 的本地求职 Skill。
 它理解你的真实经历和求职底线，复用你本人登录的浏览器，完成搜索、判断、去重、定制沟通与送达核验。
 
-[![npm](https://img.shields.io/npm/v/bossmate?logo=npm&color=CB3837)](https://www.npmjs.com/package/bossmate)
-[![GitHub stars](https://img.shields.io/github/stars/yinren112/bossmate?style=flat&logo=github)](https://github.com/yinren112/bossmate/stargazers)
-[![License](https://img.shields.io/github/license/yinren112/bossmate)](LICENSE)
+[![npm](https://img.shields.io/npm/v/job-search-ai?logo=npm&color=CB3837)](https://www.npmjs.com/package/job-search-ai)
+[![GitHub stars](https://img.shields.io/github/stars/explore-ai-dev/job-search-ai?style=flat&logo=github)](https://github.com/explore-ai-dev/job-search-ai/stargazers)
+[![License](https://img.shields.io/github/license/explore-ai-dev/job-search-ai)](LICENSE)
 [![Node.js](https://img.shields.io/badge/Node.js-22%2B-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 [![Windows verified](https://img.shields.io/badge/Windows-verified-0078D4?logo=windows)](#运行要求)
 
@@ -18,16 +18,16 @@
 </div>
 
 > [!IMPORTANT]
-> BossMate 不索取账号密码、短信验证码、Cookie 或会话令牌。登录只在你看得见的专用浏览器中，由你本人完成；简历、偏好、沟通记录和浏览器资料默认只留在本机。
+> Job Search AI 不索取账号密码、短信验证码、Cookie 或会话令牌。登录只在你看得见的专用浏览器中，由你本人完成；简历、偏好、沟通记录和浏览器资料默认只留在本机。
 
 > [!CAUTION]
-> 任何招聘平台自动化都可能遇到验证、限流、账号异常或页面变化。BossMate 遇到安全验证、账号异常、对象不确定或送达无法确认时会停止，但不能保证账号绝对安全。请遵守 BOSS 直聘当前规则并自行判断使用风险。
+> 任何招聘平台自动化都可能遇到验证、限流、账号异常或页面变化。Job Search AI 遇到安全验证、账号异常、对象不确定或送达无法确认时会停止，但不能保证账号绝对安全。请遵守 BOSS 直聘当前规则并自行判断使用风险。
 
 ## 它解决的不是“点得更快”
 
-多数求职工具优化的是投递数量。BossMate 优化的是：**每次沟通是否值得、真实、没有发错，而且能留下证据。**
+多数求职工具优化的是投递数量。Job Search AI 优化的是：**每次沟通是否值得、真实、没有发错，而且能留下证据。**
 
-| | 常见批量投递工具 | BossMate |
+| | 常见批量投递工具 | Job Search AI |
 |---|---|---|
 | 使用方式 | 再打开一个插件或应用 | 安装进你已经在用的 AI Agent |
 | AI 能力 | 另外配置模型与 API Key | 直接由当前 Agent 理解简历和 JD |
@@ -37,21 +37,21 @@
 | 发送结果 | 点击即算完成 | 必须绑定同一条消息并看到送达/已读 |
 | 数据位置 | 取决于第三方服务 | 私有工作区与浏览器资料留在本机 |
 
-BossMate 不追求“今天必须发够多少条”。没有合格岗位时，正确结果就是 **0 条**。
+Job Search AI 不追求“今天必须发够多少条”。没有合格岗位时，正确结果就是 **0 条**。
 
 ## 30 秒开始
 
 需要 Node.js 22 或更高版本。
 
 ```bash
-npx bossmate
+npx job-search-ai
 ```
 
 安装完成后，对你的 AI Agent 说：
 
-> 使用 BossMate。先读取我的简历，问清楚目标岗位和硬性要求，再帮我配置专用浏览器。
+> 使用 Job Search AI。先读取我的简历，问清楚目标岗位和硬性要求，再帮我配置专用浏览器。
 
-BossMate 会依次：
+Job Search AI 会依次：
 
 1. 请你提供简历、作品集或可读取的本地文件；
 2. 提取可核实的经历，并请你确认哪些话可以说、哪些不能说；
@@ -63,29 +63,29 @@ BossMate 会依次：
 ### 只安装给一个 Agent
 
 ```bash
-npx bossmate --agent codex
-npx bossmate --agent claude
-npx bossmate --agent opencode
-npx bossmate --agent hermes
-npx bossmate --agent workbuddy
+npx job-search-ai --agent codex
+npx job-search-ai --agent claude
+npx job-search-ai --agent opencode
+npx job-search-ai --agent hermes
+npx job-search-ai --agent workbuddy
 ```
 
 安装到当前项目，而不是用户目录：
 
 ```bash
-npx bossmate --agent all --scope project
+npx job-search-ai --agent all --scope project
 ```
 
-更新已有安装时，BossMate 会先保留一份带时间戳的备份：
+更新已有安装时，Job Search AI 会先保留一份带时间戳的备份：
 
 ```bash
-npx bossmate --update
+npx job-search-ai --update
 ```
 
 无法访问 npm 时可直接从 GitHub 安装：
 
 ```bash
-npx github:yinren112/bossmate
+npx github:explore-ai-dev/job-search-ai
 ```
 
 ## 它怎样工作
@@ -144,15 +144,15 @@ Skill 指令与核心工作流共用同一份，不为不同 Agent 维护行为�
 
 ## 为什么使用裸 CDP
 
-BossMate 直接连接用户自己打开、自己登录的专用浏览器，通过 Chrome DevTools Protocol 完成页面读取和操作。不注入浏览器扩展，不调用 BOSS 内部接口，也不在后台接管用户的日常浏览器。
+Job Search AI 直接连接用户自己打开、自己登录的专用浏览器，通过 Chrome DevTools Protocol 完成页面读取和操作。不注入浏览器扩展，不调用 BOSS 内部接口，也不在后台接管用户的日常浏览器。
 
 这一层只使用 Node.js 22 自带能力，没有额外运行依赖。
 
 ## 开发与验证
 
 ```bash
-git clone https://github.com/yinren112/bossmate.git
-cd bossmate
+git clone https://github.com/explore-ai-dev/job-search-ai.git
+cd job-search-ai
 npm test
 npm run pack:check
 ```
@@ -169,7 +169,7 @@ npm run pack:check
 
 ## 参与贡献
 
-欢迎提交 [Issue](https://github.com/yinren112/bossmate/issues) 或 Pull Request。最有价值的反馈包括：
+欢迎提交 [Issue](https://github.com/explore-ai-dev/job-search-ai/issues) 或 Pull Request。最有价值的反馈包括：
 
 - 哪个 Agent 没有正确发现 Skill；
 - 哪个 BOSS 页面读取失败，并且当时没有安全验证；

@@ -8,19 +8,19 @@ const arg = name => {
 };
 
 if (process.argv.includes('--help') || process.argv.includes('-h')) {
-  console.log(`BossMate private workspace setup
+  console.log(`Job Search AI private workspace setup
 
 Usage:
   node scripts/setup.js [--home=<path>]
 
 Options:
-  --home=<path>  Private workspace location; defaults to ~/.bossmate
+  --home=<path>  Private workspace location; defaults to ~/.job-search-ai
   --help         Show this help without creating files`);
   process.exit(0);
 }
 
-const home = path.resolve(arg('home') || process.env.BOSSMATE_HOME || process.env.BOSS_JOB_HOME ||
-  path.join(process.env.USERPROFILE || process.env.HOME || process.cwd(), '.bossmate'));
+const home = path.resolve(arg('home') || process.env.JOB_SEARCH_AI_HOME || process.env.BOSS_JOB_HOME ||
+  path.join(process.env.USERPROFILE || process.env.HOME || process.cwd(), '.job-search-ai'));
 const assets = path.resolve(__dirname, '..', 'assets');
 const files = [
   ['profile.template.md', 'profile.md'],

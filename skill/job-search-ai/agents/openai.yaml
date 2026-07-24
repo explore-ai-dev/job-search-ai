@@ -1,0 +1,7 @@
+interface:
+  display_name: "Job Search AI"
+  short_description: "Local AI-agent BOSS search with evidence and send gates"
+  default_prompt: "Use $job-search-ai to configure my profile and run a safe BOSS job-search workflow."
+
+policy:
+  allow_implicit_invocation: true

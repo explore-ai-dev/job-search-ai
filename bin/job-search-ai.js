@@ -5,7 +5,7 @@ const os = require('os');
 const path = require('path');
 const readline = require('readline/promises');
 
-const SKILL_NAME = 'bossmate';
+const SKILL_NAME = 'job-search-ai';
 const source = path.resolve(__dirname, '..', 'skill', SKILL_NAME);
 const argv = process.argv.slice(2);
 
@@ -57,7 +57,7 @@ function installOne(item, update) {
   fs.rmSync(temp, { recursive: true, force: true });
   fs.cpSync(source, temp, { recursive: true });
   const skill = fs.readFileSync(path.join(temp, 'SKILL.md'), 'utf8');
-  if (!/^---[\s\S]*?\nname:\s*bossmate\s*$/m.test(skill)) {
+  if (!/^---[\s\S]*?\nname:\s*job-search-ai\s*$/m.test(skill)) {
     fs.rmSync(temp, { recursive: true, force: true });
     throw new Error('Bundled SKILL.md failed validation');
   }
@@ -73,11 +73,11 @@ function installOne(item, update) {
 
 function help() {
   console.log(`
-BossMate — install the AI-native BOSS job-search skill
+Job Search AI — install the AI-native BOSS job-search skill
 
 Usage:
-  npx github:yinren112/bossmate
-  bossmate --agent <all|codex|claude|opencode|hermes|workbuddy>
+  npx github:explore-ai-dev/job-search-ai
+  job-search-ai --agent <all|codex|claude|opencode|hermes|workbuddy>
 
 Options:
   --agent <name>       Agent target; default is interactive
@@ -133,11 +133,11 @@ async function main() {
     console.log(`${result.agent.padEnd(10)} ${result.status.padEnd(10)} ${result.target}${suffix}`);
     if (result.status === 'exists') blocked = true;
   }
-  console.log('\nNext: ask your agent, "Use $bossmate to configure my resume and job preferences."');
+  console.log('\nNext: ask your agent, "Use $job-search-ai to configure my resume and job preferences."');
   if (blocked) process.exitCode = 2;
 }
 
 main().catch(error => {
-  console.error(`BossMate install failed: ${error.message}`);
+  console.error(`Job Search AI install failed: ${error.message}`);
   process.exit(1);
 });

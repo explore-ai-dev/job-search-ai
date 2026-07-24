@@ -1,5 +1,5 @@
 {
-  "name": "bossmate",
+  "name": "job-search-ai",
   "version": "0.2.0",
   "description": "AI-native BOSS job-search skill with local browser control, evidence gates, and recruiter deduplication.",
   "keywords": [
@@ -13,17 +13,16 @@
     "hermes"
   ],
   "license": "MIT",
-  "author": "yinren112",
-  "homepage": "https://github.com/yinren112/bossmate#readme",
+  "homepage": "https://github.com/explore-ai-dev/job-search-ai#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yinren112/bossmate.git"
+    "url": "git+https://github.com/explore-ai-dev/job-search-ai.git"
   },
   "bugs": {
-    "url": "https://github.com/yinren112/bossmate/issues"
+    "url": "https://github.com/explore-ai-dev/job-search-ai/issues"
   },
   "bin": {
-    "bossmate": "bin/bossmate.js"
+    "job-search-ai": "bin/job-search-ai.js"
   },
   "files": [
     "bin/",
@@ -35,7 +34,7 @@
     "node": ">=22"
   },
   "scripts": {
-    "test": "node tests/install.test.js && node skill/bossmate/scripts/test.js && node skill/bossmate/scripts/privacy-scan.js && node scripts/release-check.js",
+    "test": "node tests/install.test.js && node skill/job-search-ai/scripts/test.js && node skill/job-search-ai/scripts/privacy-scan.js && node scripts/release-check.js",
     "pack:check": "npm pack --dry-run"
   },
   "publishConfig": {

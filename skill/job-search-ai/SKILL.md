@@ -1,9 +1,9 @@
 ---
-name: bossmate
-description: Run a local, evidence-based BOSS job-search workflow through a user-owned, logged-in Edge or Chrome browser using bare Chrome DevTools Protocol. Use when an AI agent needs to help a user configure job preferences from a resume, set up and log in to a dedicated BOSS browser, search and read complete job descriptions, assess fit/pay/remote/risk evidence, prevent duplicate recruiter outreach, draft truthful first messages, send, and verify delivery. Also use when continuing or auditing an existing BossMate workspace.
+name: job-search-ai
+description: Run a local, evidence-based BOSS job-search workflow through a user-owned, logged-in Edge or Chrome browser using bare Chrome DevTools Protocol. Use when an AI agent needs to help a user configure job preferences from a resume, set up and log in to a dedicated BOSS browser, search and read complete job descriptions, assess fit/pay/remote/risk evidence, prevent duplicate recruiter outreach, draft truthful first messages, send, and verify delivery. Also use when continuing or auditing an existing Job Search AI workspace.
 ---
 
-# BossMate
+# Job Search AI
 
 Operate as the user's job-search agent. Use the bundled scripts as the deterministic browser, ledger, deduplication, send-gate, and delivery-verification layer. Keep judgment and writing in the current host agent; never invoke a different AI product behind the user's back.
 
@@ -11,8 +11,8 @@ Operate as the user's job-search agent. Use the bundled scripts as the determini
 
 Use `BOSS_JOB_HOME` when set. Otherwise use:
 
-- Windows: `%USERPROFILE%\.bossmate`
-- macOS/Linux: `$HOME/.bossmate`
+- Windows: `%USERPROFILE%\.job-search-ai`
+- macOS/Linux: `$HOME/.job-search-ai`
 
 Never store resumes, browser profiles, chats, or the live ledger inside this Skill folder.
 

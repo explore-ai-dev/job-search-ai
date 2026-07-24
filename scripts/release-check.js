@@ -5,7 +5,7 @@ const root = path.resolve(__dirname, '..');
 const skipDirs = new Set(['.git', 'node_modules']);
 const skipFiles = new Set([
   path.resolve(__filename),
-  path.join(root, 'skill', 'bossmate', 'scripts', 'privacy-scan.js'),
+  path.join(root, 'skill', 'job-search-ai', 'scripts', 'privacy-scan.js'),
 ]);
 const patterns = [
   ['private-windows-path', /C:\\Users\\/i],
@@ -42,9 +42,9 @@ if (hits.length) {
 }
 
 const required = [
-  'README.md', 'LICENSE', 'package.json', 'bin/bossmate.js',
-  'skill/bossmate/SKILL.md', 'skill/bossmate/scripts/boss.js',
-  'skill/bossmate/scripts/cdp.js'
+  'README.md', 'LICENSE', 'package.json', 'bin/job-search-ai.js',
+  'skill/job-search-ai/SKILL.md', 'skill/job-search-ai/scripts/boss.js',
+  'skill/job-search-ai/scripts/cdp.js'
 ];
 for (const file of required) {
   if (!fs.existsSync(path.join(root, file))) {

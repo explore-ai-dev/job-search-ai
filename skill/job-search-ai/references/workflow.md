@@ -1,6 +1,6 @@
 # Workflow
 
-Run commands from the Skill root. Use `BOSSMATE_HOME` if the private workspace is not the default.
+Run commands from the Skill root. Use `JOB_SEARCH_AI_HOME` if the private workspace is not the default.
 
 ## Start every run
 

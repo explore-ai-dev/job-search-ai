@@ -12,7 +12,7 @@ Run:
 node scripts/setup.js
 ```
 
-Set `BOSSMATE_HOME` when the user wants a different private location. `BOSS_JOB_HOME` remains a compatibility alias.
+Set `JOB_SEARCH_AI_HOME` when the user wants a different private location. `BOSS_JOB_HOME` remains a compatibility alias.
 
 ## Interview
 
@@ -47,9 +47,9 @@ Keep `<home>/data/ledger.json` local.
 
 Use the same Skill folder without changing business logic:
 
-- Codex/OpenCode project skill: `.agents/skills/bossmate/`
-- Claude Code project skill: `.claude/skills/bossmate/`
-- Hermes: install or copy under `~/.hermes/skills/.../bossmate/`
-- WorkBuddy project skill: `.workbuddy/skills/bossmate/`
+- Codex/OpenCode project skill: `.agents/skills/job-search-ai/`
+- Claude Code project skill: `.claude/skills/job-search-ai/`
+- Hermes: install or copy under `~/.hermes/skills/.../job-search-ai/`
+- WorkBuddy project skill: `.workbuddy/skills/job-search-ai/`
 
 Do not maintain separate forks for different agents.

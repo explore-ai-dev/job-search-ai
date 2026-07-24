@@ -5,8 +5,8 @@ const fs = require('fs');
 const os = require('os');
 const path = require('path');
 
-const DEFAULT_HOME = path.join(process.env.USERPROFILE || process.env.HOME || process.cwd(), '.bossmate');
-const ROOT = path.resolve(process.env.BOSSMATE_HOME || process.env.BOSS_JOB_HOME || DEFAULT_HOME);
+const DEFAULT_HOME = path.join(process.env.USERPROFILE || process.env.HOME || process.cwd(), '.job-search-ai');
+const ROOT = path.resolve(process.env.JOB_SEARCH_AI_HOME || process.env.BOSS_JOB_HOME || DEFAULT_HOME);
 const ARCHIVE = path.join(ROOT, 'archive');
 const DATA_DIR = path.join(ROOT, 'data');
 const LEDGER_FILE = path.join(DATA_DIR, 'ledger.json');
